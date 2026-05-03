@@ -1,0 +1,280 @@
+{
+  "session_id": "20260503_030715_ebb3b5",
+  "timestamp": "2026-05-03T03:07:15.095395",
+  "events": [
+    {
+      "EventID": 1,
+      "UtcTime": "2026-05-03T03:07:15.094983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "CommandLine": "ransomware.exe --encrypt --key=xK9mZ3 --target=C:\\Users",
+      "ParentProcessId": 23105,
+      "ParentImage": "C:\\Windows\\System32\\cmd.exe",
+      "label": 1
+    },
+    {
+      "EventID": 1,
+      "UtcTime": "2026-05-03T03:07:16.094983",
+      "ProcessGuid": "{7554F9DF-81AF-4FF7-9634-4B9BFA22A56F}",
+      "ProcessId": 42106,
+      "Image": "C:\\Windows\\System32\\vssadmin.exe",
+      "CommandLine": "vssadmin.exe delete shadows /all /quiet",
+      "ParentProcessId": 18695,
+      "ParentImage": "C:\\Windows\\Temp\\ransomware.exe",
+      "label": 1
+    },
+    {
+      "EventID": 1,
+      "UtcTime": "2026-05-03T03:07:17.094983",
+      "ProcessGuid": "{E7872026-6CC0-4AA8-9340-7996289F6768}",
+      "ProcessId": 54366,
+      "Image": "C:\\Windows\\System32\\bcdedit.exe",
+      "CommandLine": "bcdedit.exe /set {default} recoveryenabled no",
+      "ParentProcessId": 18695,
+      "ParentImage": "C:\\Windows\\Temp\\ransomware.exe",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:18.094983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0000.pptx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:18.394983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0001.png.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:18.694983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0002.pptx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:18.994983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0003.xlsx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:19.294983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0004.docx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:19.594983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0005.pptx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:19.894983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0006.txt.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:20.194983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0007.pptx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:20.494983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0008.jpg.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:20.794983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0009.docx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:21.094983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0010.xlsx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:21.394983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0011.pdf.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:21.694983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0012.docx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:21.994983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0013.pptx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:22.294983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0014.xlsx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:22.594983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0015.jpg.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:22.894983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0016.pdf.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:23.194983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0017.docx.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:23.494983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0018.pdf.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 11,
+      "UtcTime": "2026-05-03T03:07:23.794983",
+      "ProcessGuid": "{95D8A6DB-73D8-474B-B223-AAB23AC33CF4}",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetFilename": "C:\\Users\\User\\Documents\\file_0019.png.wncry",
+      "label": 1
+    },
+    {
+      "EventID": 3,
+      "UtcTime": "2026-05-03T03:07:20.094983",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "DestinationIp": "225.168.206.106",
+      "DestinationPort": 9000,
+      "Protocol": "tcp",
+      "label": 1
+    },
+    {
+      "EventID": 13,
+      "UtcTime": "2026-05-03T03:07:21.094983",
+      "ProcessId": 18695,
+      "Image": "C:\\Windows\\Temp\\ransomware.exe",
+      "TargetObject": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\SysHelper",
+      "Details": "C:\\Windows\\Temp\\ransomware.exe --persist",
+      "label": 1
+    },
+    {
+      "EventID": 1,
+      "UtcTime": "2026-05-03T03:08:15.094983",
+      "ProcessGuid": "{BCFE2A1D-2E8F-4DB3-959F-2DAF93FA480F}",
+      "ProcessId": 64029,
+      "Image": "C:\\Windows\\System32\\cmd.exe",
+      "CommandLine": "cmd.exe /c vssadmin delete shadows /all /quiet & wbadmin delete catalog -quiet",
+      "ParentProcessId": 35773,
+      "ParentImage": "C:\\Windows\\System32\\wscript.exe",
+      "label": 1
+    },
+    {
+      "EventID": 1,
+      "UtcTime": "2026-05-03T03:08:16.094983",
+      "ProcessGuid": "{C4C10386-A04A-4374-8F18-7EBDFF0298A9}",
+      "ProcessId": 65286,
+      "Image": "C:\\Windows\\System32\\vssadmin.exe",
+      "CommandLine": "vssadmin delete shadows /all /quiet",
+      "ParentProcessId": 64029,
+      "ParentImage": "C:\\Windows\\System32\\cmd.exe",
+      "label": 1
+    },
+    {
+      "EventID": 1,
+      "UtcTime": "2026-05-03T03:08:17.094983",
+      "ProcessGuid": "{D2F75B85-85CC-43FC-811E-E1ED8CFE6BFF}",
+      "ProcessId": 44754,
+      "Image": "C:\\Windows\\System32\\wmic.exe",
+      "CommandLine": "wmic.exe shadowcopy delete",
+      "ParentProcessId": 64029,
+      "ParentImage": "C:\\Windows\\System32\\cmd.exe",
+      "label": 1
+    },
+    {
+      "EventID": 13,
+      "UtcTime": "2026-05-03T03:08:18.094983",
+      "ProcessId": 64029,
+      "Image": "C:\\Windows\\System32\\cmd.exe",
+      "TargetObject": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\VSS",
+      "Details": "DWORD (0x00000004)",
+      "label": 1
+    }
+  ]
+}

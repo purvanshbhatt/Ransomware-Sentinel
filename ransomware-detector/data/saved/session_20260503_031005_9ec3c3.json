@@ -1,0 +1,727 @@
+{
+  "session_id": "20260503_031005_9ec3c3",
+  "timestamp": "2026-05-03T03:10:05.593560",
+  "events": [
+    {
+      "event_id": 1,
+      "event_name": "ProcessCreate",
+      "timestamp": "2026-05-03T03:10:05.538",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "ransomware.exe --encrypt --key=xK9mZ3 --target=C:\\Users",
+      "parent_process_id": 41150,
+      "parent_image": "C:\\Windows\\System32\\cmd.exe",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [],
+      "mitre_tactics": [],
+      "mitre_severity": ""
+    },
+    {
+      "event_id": 1,
+      "event_name": "ProcessCreate",
+      "timestamp": "2026-05-03T03:10:06.538",
+      "process_id": 38001,
+      "process_guid": "{7E98E7DE-C206-48E2-AF08-19CD730FEEE0}",
+      "image": "C:\\Windows\\System32\\vssadmin.exe",
+      "command_line": "vssadmin.exe delete shadows /all /quiet",
+      "parent_process_id": 61715,
+      "parent_image": "C:\\Windows\\Temp\\ransomware.exe",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1490"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 1,
+      "event_name": "ProcessCreate",
+      "timestamp": "2026-05-03T03:10:07.538",
+      "process_id": 26260,
+      "process_guid": "{2D7F3C3C-982C-4678-B045-002D8CFE7ABB}",
+      "image": "C:\\Windows\\System32\\bcdedit.exe",
+      "command_line": "bcdedit.exe /set {default} recoveryenabled no",
+      "parent_process_id": 61715,
+      "parent_image": "C:\\Windows\\Temp\\ransomware.exe",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1490",
+        "T1562.001"
+      ],
+      "mitre_tactics": [
+        "Defense Evasion",
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:08.538",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0000.xlsx.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:08.838",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0001.pdf.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:09.138",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0002.jpg.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:09.438",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0003.txt.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:09.738",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0004.pdf.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:10.038",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0005.pptx.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:10.338",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0006.txt.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 3,
+      "event_name": "NetworkConnect",
+      "timestamp": "2026-05-03T03:10:10.538",
+      "process_id": 61715,
+      "process_guid": "",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "125.246.190.101",
+      "destination_port": 443,
+      "protocol": "tcp",
+      "target_filename": "",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [],
+      "mitre_tactics": [],
+      "mitre_severity": ""
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:10.638",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0007.jpg.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:10.938",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0008.jpg.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:11.238",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0009.docx.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:11.538",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0010.png.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 13,
+      "event_name": "RegistrySetValue",
+      "timestamp": "2026-05-03T03:10:11.538",
+      "process_id": 61715,
+      "process_guid": "",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "",
+      "target_object": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\SysHelper",
+      "registry_details": "C:\\Windows\\Temp\\ransomware.exe --persist",
+      "label": 1,
+      "mitre_techniques": [
+        "T1547.001"
+      ],
+      "mitre_tactics": [
+        "Persistence"
+      ],
+      "mitre_severity": "high"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:11.838",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0011.jpg.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:12.138",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0012.xlsx.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:12.438",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0013.jpg.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:12.738",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0014.xlsx.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:13.038",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0015.jpg.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:13.338",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0016.xlsx.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:13.638",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0017.docx.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:13.938",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0018.jpg.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 11,
+      "event_name": "FileCreate",
+      "timestamp": "2026-05-03T03:10:14.238",
+      "process_id": 61715,
+      "process_guid": "{B9223555-3DEE-4C61-A35D-35958D6445A4}",
+      "image": "C:\\Windows\\Temp\\ransomware.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "C:\\Users\\User\\Documents\\file_0019.jpg.wncry",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1486"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 1,
+      "event_name": "ProcessCreate",
+      "timestamp": "2026-05-03T03:11:05.538",
+      "process_id": 47460,
+      "process_guid": "{46DB4EF6-ADE1-4F16-BC44-C80DB54C6DC5}",
+      "image": "C:\\Windows\\System32\\cmd.exe",
+      "command_line": "cmd.exe /c vssadmin delete shadows /all /quiet & wbadmin delete catalog -quiet",
+      "parent_process_id": 47226,
+      "parent_image": "C:\\Windows\\System32\\wscript.exe",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1059.003",
+        "T1490"
+      ],
+      "mitre_tactics": [
+        "Execution",
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 1,
+      "event_name": "ProcessCreate",
+      "timestamp": "2026-05-03T03:11:06.538",
+      "process_id": 11626,
+      "process_guid": "{28E429C0-4E68-4519-822D-0B25FCA32CE7}",
+      "image": "C:\\Windows\\System32\\vssadmin.exe",
+      "command_line": "vssadmin delete shadows /all /quiet",
+      "parent_process_id": 47460,
+      "parent_image": "C:\\Windows\\System32\\cmd.exe",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1490"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 1,
+      "event_name": "ProcessCreate",
+      "timestamp": "2026-05-03T03:11:07.538",
+      "process_id": 3152,
+      "process_guid": "{29BD1972-9D84-4C2F-82D7-6DCD8DCC4780}",
+      "image": "C:\\Windows\\System32\\wmic.exe",
+      "command_line": "wmic.exe shadowcopy delete",
+      "parent_process_id": 47460,
+      "parent_image": "C:\\Windows\\System32\\cmd.exe",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "",
+      "target_object": "",
+      "registry_details": "",
+      "label": 1,
+      "mitre_techniques": [
+        "T1490"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    },
+    {
+      "event_id": 13,
+      "event_name": "RegistrySetValue",
+      "timestamp": "2026-05-03T03:11:08.538",
+      "process_id": 47460,
+      "process_guid": "",
+      "image": "C:\\Windows\\System32\\cmd.exe",
+      "command_line": "",
+      "parent_process_id": 0,
+      "parent_image": "",
+      "destination_ip": "",
+      "destination_port": 0,
+      "protocol": "",
+      "target_filename": "",
+      "target_object": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\VSS",
+      "registry_details": "DWORD (0x00000004)",
+      "label": 1,
+      "mitre_techniques": [
+        "T1490"
+      ],
+      "mitre_tactics": [
+        "Impact"
+      ],
+      "mitre_severity": "critical"
+    }
+  ]
+}
